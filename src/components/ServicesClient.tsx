@@ -115,7 +115,7 @@ export function ServicesClient() {
               <span className="italic text-[#C17B70]">Purpose</span>
             </h1>
             <p className="text-base sm:text-lg text-[#6E635D] leading-relaxed">
-              Every ritual at Rivona International Spa is thoughtfully designed
+              Every ritual at Rivona The House Of Wellness is thoughtfully designed
               to restore balance, quiet the mind, and awaken the senses.
             </p>
           </FadeUp>

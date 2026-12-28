@@ -90,7 +90,7 @@ export function ReservationsCtaSection() {
           <div className="relative flex items-center justify-center w-[95vw] max-w-[780px] aspect-square rounded-full overflow-hidden border border-[#E3CBAB]/70">
             <img
               src={CTA_IMAGE}
-              alt="Rivona International Spa warm arched sanctuary"
+              alt="Rivona The House Of Wellness warm arched sanctuary"
               className="absolute inset-0 h-full w-full object-cover"
             />
             <div
@@ -99,7 +99,7 @@ export function ReservationsCtaSection() {
             />
             <div className="relative z-10 flex flex-col items-center justify-center text-center w-[82vw] max-w-[460px] aspect-square rounded-full border border-[#E3CBAB]/55 bg-[#231F1D]/25 backdrop-blur-sm px-6 sm:px-10">
               <p className="text-xs tracking-[0.24em] uppercase text-[#E3CBAB]">
-                RIVONA INTERNATIONAL SPA
+                RIVONA THE HOUSE OF WELLNESS · SURAT
               </p>
               <h2 className="mt-4 font-display text-4xl sm:text-5xl md:text-6xl font-medium leading-[1.08] text-white">
                 Give Yourself
@@ -142,7 +142,7 @@ export function ReservationsCtaSection() {
         >
           <img
             src={CTA_IMAGE}
-            alt="Warm arched plaster corridor and serene sanctuary at Rivona International Spa"
+            alt="Warm arched plaster corridor and serene sanctuary at Rivona The House Of Wellness"
             loading="lazy"
             className="h-full w-full object-cover"
           />
@@ -175,7 +175,7 @@ export function ReservationsCtaSection() {
             style={{ color: eyebrowColor }}
             className="text-[11px] sm:text-xs font-medium tracking-[0.24em] uppercase"
           >
-            RIVONA INTERNATIONAL SPA
+            RIVONA THE HOUSE OF WELLNESS · SURAT
           </motion.p>
 
           <motion.h2

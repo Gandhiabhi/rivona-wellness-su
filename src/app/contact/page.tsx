@@ -3,9 +3,9 @@ import { buildPageMetadata } from "@/lib/seo";
 import { ContactClient } from "@/components/ContactClient";
 
 export const metadata = buildPageMetadata({
-  title: "Plan Your Visit — Rivona International Spa, Ahmedabad",
+  title: "Plan Your Visit — Rivona The House Of Wellness | Surat",
   description:
-    "Reserve your personalized spa experience at Rivona International Spa in Chandkheda, Ahmedabad. Open daily from 11:00 AM to 9:00 PM.",
+    "Reserve your personalized spa experience at Rivona The House Of Wellness | Surat in Vesu, Surat. Open daily from 11:00 AM to 9:00 PM.",
   path: "/contact",
 });
 

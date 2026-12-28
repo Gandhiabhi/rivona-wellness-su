@@ -1,19 +1,19 @@
 export const SITE_CONFIG = {
-  brandName: "Rivona International Spa",
+  brandName: "Rivona The House Of Wellness | Surat",
   shortName: "Rivona",
   tagline: "THE HOUSE OF WELLNESS",
   url: "https://rivonainternationalspa.com",
-  phone: "+91 63577 71157",
-  phoneHref: "tel:+916357771157",
+  phone: "090992 33442",
+  phoneHref: "tel:+919099233442",
   email: "therivonaiternationalspa@gmail.com",
   emailHref: "mailto:therivonaiternationalspa@gmail.com",
   address:
-    "Shop No-103 to 106, Amarkunj Ame, near Tapovan Circle, Chandkheda, Ahmedabad, Gujarat 382424",
-  shortAddress: "Chandkheda, Ahmedabad",
+    "Third Floor, Aakash Retail, Shop No 301, 302, NM Mavani Rd, Vesu, Surat, Gujarat 395007",
+  shortAddress: "Vesu, Surat",
   hours: "Open daily · 11:00 AM – 9:00 PM",
   hoursCompact: "11 AM — 09 PM",
   mapsUrl:
-    "https://www.google.com/maps/search/?api=1&query=Shop+No-103+to+106+Amarkunj+Ame+near+Tapovan+Circle+Chandkheda+Ahmedabad+Gujarat+382424",
+    "https://www.google.com/maps/search/?api=1&query=Third+Floor+Aakash+Retail+Shop+No+301+302+NM+Mavani+Rd+Vesu+Surat+Gujarat+395007",
   logoPath: "/images/rivona-logo.png",
   social: {
     instagramHandle: "@rivona_international_spa",
@@ -45,7 +45,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     id: "grand-arrival",
     h1: "THE GRAND ARRIVAL",
     subtitle:
-      "Rivona International Spa is a premium urban wellness destination that offers an elegant escape from everyday life through personalized therapies, luxurious surroundings, and exceptional service.",
+      "Rivona The House Of Wellness | Surat is a premium urban wellness destination that offers an elegant escape from everyday life through personalized therapies, luxurious surroundings, and exceptional service.",
   },
   {
     id: "rediscover-balance",
@@ -102,10 +102,10 @@ export const DAY_SPA_SCHEMA = {
   address: {
     "@type": "PostalAddress",
     streetAddress:
-      "Shop No-103 to 106, Amarkunj Ame, near Tapovan Circle, Chandkheda",
-    addressLocality: "Ahmedabad",
+      "Third Floor, Aakash Retail, Shop No 301, 302, NM Mavani Rd, Vesu",
+    addressLocality: "Surat",
     addressRegion: "Gujarat",
-    postalCode: "382424",
+    postalCode: "395007",
     addressCountry: "IN",
   },
   sameAs: [
@@ -127,14 +127,14 @@ export const SPACE_TILES: SpaceTile[] = [
   {
     id: "spa-hallway-sanctuary",
     title: "Spa Hallway Sanctuary",
-    alt: "Warm architectural spa hallway with ambient sconce lighting and archways at Rivona International Spa",
+    alt: "Warm architectural spa hallway with ambient sconce lighting and archways at Rivona The House Of Wellness",
     image: "/images/lobby-corridor.png",
     gridClass: "md:col-span-7 md:row-span-2 aspect-[16/10] md:aspect-auto md:min-h-[420px]",
   },
   {
     id: "hydro-bath-suite",
     title: "Hydro Bath Suite",
-    alt: "Private luxury therapy room equipped with a hydro bath tub at Rivona International Spa",
+    alt: "Private luxury therapy room equipped with a hydro bath tub at Rivona The House Of Wellness",
     image: "/images/hydro-bath-suite.png",
     gridClass: "md:col-span-5 aspect-[4/3] md:aspect-auto md:min-h-[200px]",
   },
@@ -181,28 +181,28 @@ export const GUEST_STORIES: GuestStory[] = [
     author: "Priya Mehta",
     quote:
       "I booked a massage. I left feeling like I'd been away for the weekend.",
-    label: "Verified Google Review · Ahmedabad",
+    label: "Verified Google Review · Surat",
   },
   {
     id: "aarav-meher",
     author: "Aarav & Meher",
     quote:
       "We came in after weeks of continuous travel. It felt like a five-star retreat, quietly, in our own city.",
-    label: "Verified Google Review · Ahmedabad",
+    label: "Verified Google Review · Surat",
   },
   {
     id: "devang-patel",
     author: "Devang Patel",
     quote:
       "I've been to spas across Mumbai and Bangalore. This is the first space where I truly put my phone away.",
-    label: "Verified Google Review · Ahmedabad",
+    label: "Verified Google Review · Surat",
   },
   {
     id: "ananya-sharma",
     author: "Ananya Sharma",
     quote:
       "The room, the lighting, the warm tea afterwards — every detail is chosen to make you feel cared for.",
-    label: "Verified Google Review · Ahmedabad",
+    label: "Verified Google Review · Surat",
   },
 ];
 
@@ -291,11 +291,11 @@ export const CONTACT_FAQS: FaqItem[] = [
 export const INSTAGRAM_STRIP_IMAGES = [
   {
     src: "/images/reception-interior.png",
-    alt: "Rivona International Spa reception sanctuary",
+    alt: "Rivona The House Of Wellness reception sanctuary",
   },
   {
     src: "/images/lounge-moment.png",
-    alt: "Take a moment lounge at Rivona International Spa",
+    alt: "Take a moment lounge at Rivona The House Of Wellness",
   },
   {
     src: "/images/amber-bar.png",
@@ -303,7 +303,7 @@ export const INSTAGRAM_STRIP_IMAGES = [
   },
   {
     src: "/images/canopy-treatment-room.png",
-    alt: "Canopy therapy suite at Rivona International Spa",
+    alt: "Canopy therapy suite at Rivona The House Of Wellness",
   },
   {
     src: "/images/wellness-shelves.png",
@@ -311,6 +311,6 @@ export const INSTAGRAM_STRIP_IMAGES = [
   },
   {
     src: "/images/jacuzzi-hydro-suite.png",
-    alt: "Private Jacuzzi suite at Rivona International Spa",
+    alt: "Private Jacuzzi suite at Rivona The House Of Wellness",
   },
 ];

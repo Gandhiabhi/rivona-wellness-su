@@ -26,7 +26,7 @@ export function SiteFooter() {
               <BrandLogo variant="dark" layout="footer" />
             </Link>
             <p className="max-w-md text-sm sm:text-[15px] font-medium leading-relaxed text-[#231F1D]">
-              An elegant urban escape in Ahmedabad — personalised therapies
+              An elegant urban escape in Surat — personalised therapies
               rooted in earth-inspired Shiv Dharati wellness.
             </p>
             <div className="flex items-center gap-3 pt-1">
@@ -34,7 +34,7 @@ export function SiteFooter() {
                 href={SITE_CONFIG.social.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Rivona International Spa on Instagram"
+                aria-label="Rivona The House Of Wellness | Surat on Instagram"
                 className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#D4B591] bg-white text-[#231F1D] shadow-2xs transition-colors hover:border-[#C17B70] hover:bg-[#C17B70] hover:text-white"
               >
                 <Instagram className="h-4.5 w-4.5" />
@@ -43,7 +43,7 @@ export function SiteFooter() {
                 href={SITE_CONFIG.social.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Rivona International Spa on Facebook"
+                aria-label="Rivona The House Of Wellness | Surat on Facebook"
                 className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#D4B591] bg-white text-[#231F1D] shadow-2xs transition-colors hover:border-[#C17B70] hover:bg-[#C17B70] hover:text-white"
               >
                 <Facebook className="h-4.5 w-4.5" />
@@ -52,7 +52,7 @@ export function SiteFooter() {
                 href={SITE_CONFIG.social.youtube}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Rivona International Spa on YouTube"
+                aria-label="Rivona The House Of Wellness | Surat on YouTube"
                 className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#D4B591] bg-white text-[#231F1D] shadow-2xs transition-colors hover:border-[#C17B70] hover:bg-[#C17B70] hover:text-white"
               >
                 <Youtube className="h-4.5 w-4.5" />

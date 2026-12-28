@@ -432,7 +432,7 @@ export function ContactClient() {
                       Location
                     </p>
                     <p className="font-display text-2xl text-[#231F1D]">
-                      Ahmedabad
+                      Surat
                     </p>
                     <p className="text-sm leading-relaxed text-[#6E635D]">
                       {SITE_CONFIG.address}
@@ -479,7 +479,7 @@ export function ContactClient() {
               <div className="overflow-hidden rounded-3xl border border-[#EFE6DA] bg-[#FBF8F4] aspect-[16/10] group">
                 <img
                   src="/images/lounge-moment.png"
-                  alt="Take a moment lounge at Rivona International Spa Ahmedabad"
+                  alt="Take a moment lounge at Rivona The House Of Wellness Surat"
                   loading="lazy"
                   className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                 />

@@ -3,9 +3,9 @@ import { buildPageMetadata } from "@/lib/seo";
 import { ServicesClient } from "@/components/ServicesClient";
 
 export const metadata = buildPageMetadata({
-  title: "Experiences & Rituals — Rivona International Spa, Ahmedabad",
+  title: "Experiences & Rituals — Rivona The House Of Wellness | Surat",
   description:
-    "Explore our curated spa therapies including Basic Therapy, Premium Therapy, Beauty Therapy, and Couple Therapy at Rivona International Spa.",
+    "Explore our curated spa therapies including Basic Therapy, Premium Therapy, Beauty Therapy, and Couple Therapy at Rivona The House Of Wellness | Surat.",
   path: "/services",
 });
 

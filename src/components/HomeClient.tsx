@@ -39,7 +39,7 @@ export function HomeClient() {
                 </span>
               </h2>
               <p className="text-base sm:text-lg text-[#6E635D] leading-relaxed">
-                Rivona International Spa is a quiet urban sanctuary built on a
+                Rivona The House Of Wellness is a quiet urban sanctuary built on a
                 single belief — the body heals best when nurtured by what the
                 earth provides. Mineral clays, botanical herbs, and cold-pressed
                 essential oils, tailored to your body in the first five minutes
@@ -61,7 +61,7 @@ export function HomeClient() {
                 <div className="col-span-7 overflow-hidden rounded-3xl border border-[#EFE6DA] bg-[#FBF8F4] aspect-[4/5] group">
                   <img
                     src="/images/reception-interior.png"
-                    alt="Rivona International Spa warm backlit stone reception desk"
+                    alt="Rivona The House Of Wellness warm backlit stone reception desk"
                     className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                   />
                 </div>
@@ -171,7 +171,7 @@ export function HomeClient() {
               <div className="relative overflow-hidden rounded-[2rem] border border-[#EFE6DA] bg-[#FBF8F4] aspect-[4/4] group">
                 <img
                   src="/images/sculpted-ceiling-suite.png"
-                  alt="Skin care and relaxation sanctuary suite at Rivona International Spa"
+                  alt="Skin care and relaxation sanctuary suite at Rivona The House Of Wellness"
                   loading="lazy"
                   className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                 />

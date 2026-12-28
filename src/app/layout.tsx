@@ -8,11 +8,11 @@ import { DAY_SPA_SCHEMA, SITE_CONFIG } from "@/lib/site";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
   title: {
-    default: "Rivona International Spa — Urban Escape in Ahmedabad",
+    default: "Rivona The House Of Wellness | Surat — Urban Escape in Vesu",
     template: "%s",
   },
   description:
-    "Rivona International Spa is a premium urban wellness destination offering an elegant escape from everyday life through personalized therapies in Chandkheda, Ahmedabad.",
+    "Rivona The House Of Wellness | Surat is a premium urban wellness destination offering an elegant escape from everyday life through personalized therapies in Vesu, Surat.",
   icons: {
     icon: SITE_CONFIG.logoPath,
     apple: SITE_CONFIG.logoPath,

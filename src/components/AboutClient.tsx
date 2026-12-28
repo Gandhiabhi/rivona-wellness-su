@@ -41,7 +41,7 @@ export function AboutClient() {
                 <span className="italic text-[#C17B70]">luxury.</span>
               </h1>
               <p className="max-w-2xl text-base sm:text-lg text-[#6E635D] leading-relaxed">
-                Rivona International Spa began with a belief that wellness
+                Rivona The House Of Wellness began with a belief that wellness
                 should feel personal, unhurried, and deeply rooted in natural
                 materials.
               </p>
@@ -54,7 +54,7 @@ export function AboutClient() {
               <div className="overflow-hidden rounded-[2rem] border border-[#EFE6DA] bg-white aspect-[4/4] group shadow-[0_18px_45px_rgba(35,31,29,0.05)]">
                 <img
                   src="/images/lobby-arched.png"
-                  alt="Arched sanctuary corridor at Rivona International Spa"
+                  alt="Arched sanctuary corridor at Rivona The House Of Wellness"
                   className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                 />
               </div>
@@ -105,7 +105,7 @@ export function AboutClient() {
             <FadeUp className="lg:col-span-8 space-y-6">
               <p className="eyebrow">WHAT WE DO</p>
               <h2 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-normal text-[#231F1D] leading-[1.22]">
-                Rivona International Spa wasn&apos;t created to offer simple
+                Rivona The House Of Wellness wasn&apos;t created to offer simple
                 therapies — it was created because modern life rarely gives us
                 permission to slow down.
               </h2>

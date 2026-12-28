@@ -177,7 +177,7 @@ export function HeroVideoBackground({
 
   return (
     <section
-      aria-label="Rivona International Spa Hero Video"
+      aria-label="Rivona The House Of Wellness | Surat Hero Video"
       className="relative h-[62vh] min-h-[400px] sm:h-screen sm:min-h-[560px] w-full overflow-hidden bg-[#231F1D]"
     >
       <h1 className="sr-only">{SITE_CONFIG.brandName}</h1>
@@ -185,7 +185,7 @@ export function HeroVideoBackground({
       {/* Instant warm luxury spa poster fallback */}
       <img
         src={HERO_FALLBACK_POSTER}
-        alt="Rivona International Spa serene hallway sanctuary"
+        alt="Rivona The House Of Wellness serene hallway sanctuary"
         className="absolute inset-0 z-0 h-full w-full object-cover object-center"
       />
 

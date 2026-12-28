@@ -5,9 +5,9 @@ import { SERVICE_CATEGORIES, getServicesByCategory } from "@/data/services";
 import { SITE_CONFIG } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
-  title: "Sitemap — Rivona International Spa, Ahmedabad",
+  title: "Sitemap — Rivona The House Of Wellness | Surat",
   description:
-    "Explore all pages, therapy categories, and spa rituals available at Rivona International Spa in Chandkheda, Ahmedabad.",
+    "Explore all pages, therapy categories, and spa rituals available at Rivona The House Of Wellness | Surat in Vesu, Surat.",
   path: "/sitemap.html",
 });
 
