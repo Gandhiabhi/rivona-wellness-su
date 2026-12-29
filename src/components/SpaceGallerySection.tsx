@@ -8,9 +8,9 @@ import { FadeUp, StaggerGrid, StaggerItem } from "./MotionPrimitives";
 
 export function SpaceGallerySection() {
   return (
-    <section className="bg-white py-20 md:py-28 border-t border-[#EFE6DA]">
+    <section className="bg-white py-20 md:py-28 border-t border-[#EADCD6]">
       <div className="rivona-container">
-        <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 md:mb-16">
+        <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10 md:mb-14">
           <FadeUp>
             <p className="eyebrow">The Space</p>
             <h2 className="mt-3 font-display text-4xl sm:text-5xl font-normal text-[#231F1D] leading-[1.12]">
@@ -22,7 +22,7 @@ export function SpaceGallerySection() {
           <FadeUp delay={0.1}>
             <Link
               href="/gallery"
-              className="group inline-flex items-center gap-2 rounded-full border border-[#E3CBAB] bg-[#FBF8F4] px-6 py-3 text-xs font-medium tracking-[0.14em] uppercase text-[#231F1D] transition-all duration-300 hover:border-[#C17B70] hover:text-[#C17B70]"
+              className="group inline-flex items-center gap-2 rounded-full border border-[#EADCD6] bg-[#FAF5F2] px-6 py-3 text-xs font-medium tracking-[0.14em] uppercase text-[#231F1D] transition-all duration-300 hover:border-[#C17B70] hover:text-[#C17B70]"
             >
               <span>Tour the Sanctuary</span>
               <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -35,13 +35,13 @@ export function SpaceGallerySection() {
             <StaggerItem key={tile.id} className={tile.gridClass}>
               <Link
                 href="/gallery"
-                className="group relative block h-full w-full overflow-hidden rounded-3xl border border-[#EFE6DA] bg-[#FBF8F4]"
+                className="group relative block h-full w-full overflow-hidden rounded-3xl border border-[#EADCD6] bg-[#FAF5F2]"
               >
                 <img
                   src={tile.image}
                   alt={tile.alt}
                   loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                  className="rivona-photo h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                 />
                 <div
                   aria-hidden="true"

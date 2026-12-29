@@ -5,13 +5,13 @@
   --font-plus-jakarta: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont,
     "Segoe UI", sans-serif;
   --bg-white: #ffffff;
-  --bg-ivory: #fbf8f4;
+  --bg-ivory: #faf5f2;
   --brand-sand: #e3cbab;
   --brand-terracotta: #c17b70;
   --brand-terracotta-dark: #a8645a;
   --ink-primary: #231f1d;
   --ink-secondary: #6e635d;
-  --border-soft: #efe6da;
+  --border-soft: #eadcd6;
 }
 
 @layer base {
@@ -107,4 +107,9 @@
   height: 100% !important;
   border: 0;
   pointer-events: none;
+}
+
+/* Soft architectural champagne-rose grading to neutralize harsh tungsten yellow */
+.rivona-photo {
+  filter: saturate(0.78) hue-rotate(-8deg) brightness(1.03) contrast(0.98);
 }

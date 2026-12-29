@@ -53,7 +53,7 @@ export function InstagramFeedSection() {
                 src={item.src}
                 alt={item.alt}
                 loading="lazy"
-                className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                className="rivona-photo h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
               />
               <div className="absolute inset-0 bg-[#231F1D]/0 transition-colors duration-300 group-hover:bg-[#231F1D]/20" />
             </a>

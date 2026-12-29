@@ -208,7 +208,7 @@ export function ServicesClient() {
                       src={service.image}
                       alt={service.title}
                       loading="lazy"
-                      className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                      className="rivona-photo h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                     />
                   </div>
 
@@ -309,7 +309,7 @@ export function ServicesClient() {
                   <img
                     src={selectedService.image}
                     alt={selectedService.title}
-                    className="h-full w-full object-cover object-center"
+                    className="rivona-photo h-full w-full object-cover object-center"
                   />
                 </div>
 

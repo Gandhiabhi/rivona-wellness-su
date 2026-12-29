@@ -17,7 +17,7 @@ export function SiteFooter() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#F6EFE6] border-t border-[#DFC7A9] text-[#231F1D]">
+    <footer className="bg-[#FAF5F2] border-t border-[#EADCD6] text-[#231F1D]">
       <div className="rivona-container py-16 md:py-20">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-12">
           {/* Brand Column */}
@@ -130,7 +130,7 @@ export function SiteFooter() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-14 pt-8 border-t border-[#DFC7A9] flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between text-xs sm:text-[13px] font-semibold text-[#231F1D]">
+        <div className="mt-14 pt-8 border-t border-[#EADCD6] flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between text-xs sm:text-[13px] font-semibold text-[#231F1D]">
           <p>© {currentYear} {SITE_CONFIG.brandName}.</p>
           <p>{SITE_CONFIG.hours}</p>
           <p>Designed and developed by Gandhi Media Solutions</p>

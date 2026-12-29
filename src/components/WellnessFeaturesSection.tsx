@@ -233,11 +233,11 @@ export function WellnessFeaturesSection() {
   const prefersReduced = useReducedMotion();
 
   return (
-    <section className="bg-[#FBF8F4] py-20 md:py-28 border-t border-[#EFE6DA]">
+    <section className="bg-[#FAF5F2] py-20 md:py-28 border-t border-[#EADCD6]">
       <div className="w-full max-w-[1460px] mx-auto px-4 sm:px-6 md:px-10">
         {/* Section Header */}
         <FadeUp className="max-w-2xl mx-auto text-center mb-12 md:mb-16">
-          <span className="inline-flex items-center gap-2 rounded-full border border-[#DFC7A9] bg-white px-4 py-1.5 text-xs font-medium tracking-[0.16em] uppercase text-[#231F1D] shadow-2xs">
+          <span className="inline-flex items-center gap-2 rounded-full border border-[#EADCD6] bg-white px-4 py-1.5 text-xs font-medium tracking-[0.16em] uppercase text-[#231F1D] shadow-2xs">
             <span className="h-2 w-2 rounded-full bg-[#C17B70]" />
             <span>Our Features</span>
           </span>
@@ -248,10 +248,8 @@ export function WellnessFeaturesSection() {
           </h2>
 
           <p className="mt-4 text-sm sm:text-base text-[#6E635D] leading-relaxed">
-            From certified therapists to personalized massage rituals, we are
-            here to help your body release tension and restore natural flow.
-            Enjoy thoughtful care, cold-pressed botanical oils, and a serene spa
-            experience tailored just for you.
+            Personalized massage rituals, pure botanical oils, and serene
+            private suites designed around your body.
           </p>
         </FadeUp>
 
@@ -259,7 +257,7 @@ export function WellnessFeaturesSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 xl:gap-8 items-stretch">
           {/* Left Wide Card: 6 Massage Features + 7-Chakra Animated Light Ring */}
           <FadeUp className="lg:col-span-7 flex">
-            <div className="w-full min-h-[460px] lg:min-h-[510px] rounded-[2rem] border border-[#DCC3A4] bg-[#F3E9DC] p-7 sm:p-9 md:p-10 shadow-[0_22px_55px_rgba(35,31,29,0.08)] grid grid-cols-1 md:grid-cols-[1fr_1.35fr_1fr] gap-7 md:gap-6 items-center">
+            <div className="w-full min-h-[460px] lg:min-h-[500px] rounded-[2rem] border border-[#E4CDC6] bg-[#F5ECE8] p-7 sm:p-9 md:p-10 shadow-[0_22px_55px_rgba(35,31,29,0.06)] grid grid-cols-1 md:grid-cols-[1fr_1.35fr_1fr] gap-7 md:gap-6 items-center">
               {/* Left 3 Features */}
               <div className="grid grid-cols-3 md:grid-cols-1 gap-4 md:gap-8">
                 {LEFT_FEATURES.map((item) => (
@@ -268,7 +266,7 @@ export function WellnessFeaturesSection() {
               </div>
 
               {/* Centerpiece Card with 7-Chakra Image & Rotating Light Ring */}
-              <div className="relative flex items-center justify-center rounded-3xl border border-[#DFC7A9] bg-white px-4 py-12 sm:py-14 min-h-[340px] sm:min-h-[400px] overflow-hidden shadow-[0_10px_30px_rgba(35,31,29,0.04)]">
+              <div className="relative flex items-center justify-center rounded-3xl border border-[#EADCD6] bg-white px-4 py-12 sm:py-14 min-h-[340px] sm:min-h-[390px] overflow-hidden shadow-[0_10px_30px_rgba(35,31,29,0.04)]">
                 {/* Soft ambient warm glow behind circle */}
                 <div
                   aria-hidden="true"
@@ -364,7 +362,7 @@ export function WellnessFeaturesSection() {
 
           {/* Right Card: Our Happy Clients & Sequential Repeat-Client Meter */}
           <FadeUp delay={0.12} className="lg:col-span-5 flex">
-            <div className="w-full min-h-[460px] lg:min-h-[510px] rounded-[2rem] border border-[#DCC3A4] bg-[#F3E9DC] p-7 sm:p-9 md:p-10 flex flex-col justify-between shadow-[0_22px_55px_rgba(35,31,29,0.08)]">
+            <div className="w-full min-h-[460px] lg:min-h-[500px] rounded-[2rem] border border-[#E4CDC6] bg-[#F5ECE8] p-7 sm:p-9 md:p-10 flex flex-col justify-between shadow-[0_22px_55px_rgba(35,31,29,0.06)]">
               {/* Header */}
               <div className="flex items-start justify-between gap-4">
                 <div>
@@ -379,13 +377,13 @@ export function WellnessFeaturesSection() {
                 <Link
                   href="/contact"
                   aria-label="Reserve your next massage session"
-                  className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#D8BC9B] bg-white text-[#231F1D] shadow-2xs transition-colors hover:border-[#C17B70] hover:text-[#C17B70]"
+                  className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#EADCD6] bg-white text-[#231F1D] shadow-2xs transition-colors hover:border-[#C17B70] hover:text-[#C17B70]"
                 >
                   <CalendarCheck className="h-4.5 w-4.5" />
                 </Link>
               </div>
 
-              {/* Segmented Radial Arc Gauge (animates 0% -> 87% sequentially on scroll) */}
+              {/* Segmented Radial Arc Gauge (animates 0% -> 97% sequentially on scroll) */}
               <div className="my-6">
                 <SegmentedSatisfactionGauge />
               </div>
@@ -397,7 +395,7 @@ export function WellnessFeaturesSection() {
                   return (
                     <div
                       key={highlight.label}
-                      className="rounded-2xl border border-[#DFC7A9] bg-white p-4 sm:p-5 flex flex-col justify-between gap-3 shadow-2xs transition-colors hover:border-[#C17B70]/60"
+                      className="rounded-2xl border border-[#EADCD6] bg-white p-4 sm:p-5 flex flex-col justify-between gap-3 shadow-2xs transition-colors hover:border-[#C17B70]/60"
                     >
                       <Icon className="h-4.5 w-4.5 text-[#C17B70]" />
                       <p className="text-xs sm:text-[13px] font-medium text-[#231F1D] leading-snug">

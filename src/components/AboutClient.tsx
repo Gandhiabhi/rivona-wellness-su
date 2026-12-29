@@ -55,7 +55,7 @@ export function AboutClient() {
                 <img
                   src="/images/lobby-arched.jpg"
                   alt="Arched sanctuary corridor at Rivona The House Of Wellness"
-                  className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                  className="rivona-photo h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                 />
               </div>
             </FadeUp>

@@ -174,7 +174,7 @@ export function ContactClient() {
               <img
                 src="/images/lounge-moment.jpg"
                 alt="Take a moment. You deserve it. - Rivona The House Of Wellness reception lounge"
-                className="block w-full h-auto"
+                className="rivona-photo block w-full h-auto"
               />
             </div>
           </FadeUp>
@@ -518,7 +518,7 @@ export function ContactClient() {
                   src="/images/reception-interior.jpg"
                   alt="Rivona The House Of Wellness reception desk in Surat"
                   loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                  className="rivona-photo h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                 />
               </div>
             </FadeUp>

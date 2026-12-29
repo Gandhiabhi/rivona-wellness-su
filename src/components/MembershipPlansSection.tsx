@@ -8,17 +8,16 @@ import { FadeUp, StaggerGrid, StaggerItem } from "./MotionPrimitives";
 
 export function MembershipPlansSection() {
   return (
-    <section className="bg-[#FBF8F4] py-20 md:py-28 border-t border-[#EFE6DA]">
+    <section className="bg-[#FAF5F2] py-20 md:py-28 border-t border-[#EADCD6]">
       <div className="rivona-container">
-        <FadeUp className="max-w-2xl mx-auto text-center mb-14 md:mb-18">
+        <FadeUp className="max-w-2xl mx-auto text-center mb-12 md:mb-16">
           <p className="eyebrow">SPA MEMBERSHIP PLANS</p>
           <h2 className="mt-3 font-display text-4xl sm:text-5xl font-normal text-[#231F1D] leading-[1.12]">
             Exclusive Wellness Memberships
           </h2>
           <p className="mt-4 text-base text-[#6E635D] leading-relaxed">
-            Turn your spa visits into a dedicated rhythm of relaxation. Enjoy
-            elevated wallet credits, complimentary bonus sessions, and exclusive
-            member privileges.
+            Elevated wallet credits, bonus sessions, and priority privileges for
+            your regular wellness ritual.
           </p>
         </FadeUp>
 
@@ -31,7 +30,7 @@ export function MembershipPlansSection() {
                   className={`relative flex w-full flex-col justify-between rounded-3xl p-8 sm:p-9 transition-all duration-300 ${
                     isPopular
                       ? "bg-white border-2 border-[#C17B70] shadow-[0_20px_50px_rgba(193,123,112,0.12)]"
-                      : "bg-white border border-[#EFE6DA] hover:border-[#E3CBAB] shadow-[0_10px_30px_rgba(35,31,29,0.03)]"
+                      : "bg-white border border-[#EADCD6] hover:border-[#C17B70]/50 shadow-[0_10px_30px_rgba(35,31,29,0.03)]"
                   }`}
                 >
                   {isPopular && (

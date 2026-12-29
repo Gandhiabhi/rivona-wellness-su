@@ -91,7 +91,7 @@ export function ReservationsCtaSection() {
             <img
               src={CTA_IMAGE}
               alt="Rivona The House Of Wellness warm arched sanctuary"
-              className="absolute inset-0 h-full w-full object-cover"
+              className="rivona-photo absolute inset-0 h-full w-full object-cover"
             />
             <div
               aria-hidden="true"
@@ -129,7 +129,7 @@ export function ReservationsCtaSection() {
     <section
       ref={containerRef}
       aria-label="Reserve Your Spa Experience"
-      className="relative h-[190vh] bg-white overflow-x-clip border-t border-[#EFE6DA]"
+      className="relative h-[180vh] bg-white overflow-x-clip border-t border-[#EADCD6]"
     >
       <div className="sticky top-0 h-screen w-full overflow-hidden flex items-center justify-center bg-[#FFFFFF]">
         {/* Outer Circle (Expanding Image Reveal Ring) */}
@@ -144,7 +144,7 @@ export function ReservationsCtaSection() {
             src={CTA_IMAGE}
             alt="Warm arched plaster corridor and serene sanctuary at Rivona The House Of Wellness"
             loading="lazy"
-            className="h-full w-full object-cover"
+            className="rivona-photo h-full w-full object-cover"
           />
 
           {/* Dynamic dark warm scrim for high-contrast typography */}
