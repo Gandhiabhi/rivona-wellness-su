@@ -1,4 +1,4 @@
-﻿export const SITE_CONFIG = {
+export const SITE_CONFIG = {
   brandName: "Rivona The House Of Wellness | Surat",
   shortName: "Rivona",
   tagline: "THE HOUSE OF WELLNESS",
@@ -10,8 +10,8 @@
   address:
     "Third Floor, Aakash Retail, Shop No 301, 302, NM Mavani Rd, Vesu, Surat, Gujarat 395007",
   shortAddress: "Vesu, Surat",
-  hours: "Open daily Â· 11:00 AM â€“ 9:00 PM",
-  hoursCompact: "11 AM â€” 09 PM",
+  hours: "Open daily · 11:00 AM – 9:00 PM",
+  hoursCompact: "11 AM — 09 PM",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Third+Floor+Aakash+Retail+Shop+No+301+302+NM+Mavani+Rd+Vesu+Surat+Gujarat+395007",
   logoPath: "/images/rivona-logo.png",
@@ -23,6 +23,7 @@
     youtube: "https://www.youtube.com/@TheBlissWellness",
   },
   gtmId: "GTM-TXBRLRCB",
+  metaPixelId: process.env.NEXT_PUBLIC_META_PIXEL_ID ?? "",
 } as const;
 
 export const HERO_YOUTUBE_VIDEO_ID = "yDBW3uWHqEg";
@@ -51,13 +52,32 @@ export const HERO_SLIDES: HeroSlide[] = [
     id: "rediscover-balance",
     h1: "REDISCOVER BALANCE",
     subtitle:
-      "Personalised body, scalp, and skin rituals tailored to your week â€” designed to quiet the mind and restore energy.",
+      "Personalised body, scalp, and skin rituals tailored to your week — designed to quiet the mind and restore energy.",
   },
 ];
+
+export const RESERVATION_STORAGE_KEY = "rivona_last_reservation";
+
+export interface ReservationSubmission {
+  bookingRef: string;
+  fullName: string;
+  countryCode: string;
+  phone: string;
+  email: string;
+  experience: string;
+  category: string;
+  value: number;
+  preferredDate: string;
+  preferredTime: string;
+  message: string;
+  submittedAt: string;
+  tracked?: boolean;
+}
 
 declare global {
   interface Window {
     dataLayer?: Array<Record<string, unknown>>;
+    fbq?: (...args: unknown[]) => void;
   }
 }
 
@@ -73,6 +93,85 @@ export function pushGtmEvent(
   });
 }
 
+export function pushMetaEvent(
+  eventName: string,
+  payload?: Record<string, unknown>
+): void {
+  if (typeof window === "undefined") return;
+  if (typeof window.fbq === "function") {
+    window.fbq("track", eventName, payload ?? {});
+  }
+}
+
+export function pushGoogleAndMetaLeadEvents(
+  submission: Partial<ReservationSubmission>
+): void {
+  if (typeof window === "undefined") return;
+  const value = typeof submission.value === "number" ? submission.value : 0;
+  const experience = submission.experience ?? "Spa Experience";
+  const category = submission.category ?? "Spa Therapy";
+  const cleanDigits = (submission.phone ?? "").replace(/\D/g, "");
+  const e164Phone =
+    cleanDigits && submission.countryCode
+      ? `${submission.countryCode}${cleanDigits}`
+      : undefined;
+
+  // 1. Google Tag Manager & Google Ads Enhanced Conversions
+  pushGtmEvent("form_submission_success", {
+    form_name: "reservation_request",
+    booking_ref: submission.bookingRef,
+    experience,
+    service_category: category,
+    preferred_date: submission.preferredDate,
+    preferred_time: submission.preferredTime,
+    currency: "INR",
+    value,
+    city: "Surat",
+    ...(submission.email || e164Phone
+      ? {
+          user_data: {
+            ...(submission.email ? { email: submission.email } : {}),
+            ...(e164Phone ? { phone_number: e164Phone } : {}),
+          },
+        }
+      : {}),
+  });
+
+  // 2. GA4 Recommended Lead Event
+  pushGtmEvent("generate_lead", {
+    currency: "INR",
+    value,
+    service_name: experience,
+    service_category: category,
+    booking_ref: submission.bookingRef,
+    preferred_date: submission.preferredDate,
+    preferred_time: submission.preferredTime,
+    city: "Surat",
+  });
+
+  // 3. Meta Pixel Standard Events (Lead + Schedule) & GTM Meta Trigger
+  pushMetaEvent("Lead", {
+    content_name: experience,
+    content_category: category,
+    value,
+    currency: "INR",
+    city: "Surat",
+  });
+  pushMetaEvent("Schedule", {
+    content_name: experience,
+    content_category: category,
+    preferred_date: submission.preferredDate,
+    preferred_time: submission.preferredTime,
+  });
+  pushGtmEvent("meta_lead_conversion", {
+    content_name: experience,
+    content_category: category,
+    value,
+    currency: "INR",
+    booking_ref: submission.bookingRef,
+  });
+}
+
 export const DAY_SPA_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "DaySpa",
@@ -82,7 +181,7 @@ export const DAY_SPA_SCHEMA = {
   logo: `${SITE_CONFIG.url}/images/rivona-logo.png`,
   telephone: SITE_CONFIG.phone,
   email: SITE_CONFIG.email,
-  priceRange: "â‚¹â‚¹â‚¹",
+  priceRange: "₹₹₹",
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
@@ -181,28 +280,28 @@ export const GUEST_STORIES: GuestStory[] = [
     author: "Priya Mehta",
     quote:
       "I booked a massage. I left feeling like I'd been away for the weekend.",
-    label: "Verified Google Review Â· Surat",
+    label: "Verified Google Review · Surat",
   },
   {
     id: "aarav-meher",
     author: "Aarav & Meher",
     quote:
       "We came in after weeks of continuous travel. It felt like a five-star retreat, quietly, in our own city.",
-    label: "Verified Google Review Â· Surat",
+    label: "Verified Google Review · Surat",
   },
   {
     id: "devang-patel",
     author: "Devang Patel",
     quote:
       "I've been to spas across Mumbai and Bangalore. This is the first space where I truly put my phone away.",
-    label: "Verified Google Review Â· Surat",
+    label: "Verified Google Review · Surat",
   },
   {
     id: "ananya-sharma",
     author: "Ananya Sharma",
     quote:
-      "The room, the lighting, the warm tea afterwards â€” every detail is chosen to make you feel cared for.",
-    label: "Verified Google Review Â· Surat",
+      "The room, the lighting, the warm tea afterwards — every detail is chosen to make you feel cared for.",
+    label: "Verified Google Review · Surat",
   },
 ];
 
@@ -219,10 +318,10 @@ export const MEMBERSHIP_PLANS: MembershipPlan[] = [
   {
     id: "silver",
     name: "Silver Membership",
-    investment: "â‚¹50,000 / investment",
-    walletCredit: "â‚¹1,20,000 WALLET CREDIT",
+    investment: "₹50,000 / investment",
+    walletCredit: "₹1,20,000 WALLET CREDIT",
     features: [
-      "â‚¹1,20,000 Total Wallet Credit (2.4x Value)",
+      "₹1,20,000 Total Wallet Credit (2.4x Value)",
       "16 Standard Spa Therapies",
       "+ 4 Complimentary Bonus Sessions",
       "20 Total Spa Sessions",
@@ -232,11 +331,11 @@ export const MEMBERSHIP_PLANS: MembershipPlan[] = [
   {
     id: "gold",
     name: "Gold Membership",
-    investment: "â‚¹1,00,000 / investment",
-    walletCredit: "â‚¹2,50,000 WALLET CREDIT",
+    investment: "₹1,00,000 / investment",
+    walletCredit: "₹2,50,000 WALLET CREDIT",
     popular: true,
     features: [
-      "â‚¹2,50,000 Total Wallet Credit (2.5x Value)",
+      "₹2,50,000 Total Wallet Credit (2.5x Value)",
       "32 Standard Spa Therapies",
       "+ 10 Complimentary Bonus Sessions",
       "42 Total Spa Sessions",
@@ -247,10 +346,10 @@ export const MEMBERSHIP_PLANS: MembershipPlan[] = [
   {
     id: "platinum",
     name: "Platinum Membership",
-    investment: "â‚¹2,00,000 / investment",
-    walletCredit: "â‚¹5,00,000 WALLET CREDIT",
+    investment: "₹2,00,000 / investment",
+    walletCredit: "₹5,00,000 WALLET CREDIT",
     features: [
-      "â‚¹5,00,000 Total Wallet Credit (2.5x Value)",
+      "₹5,00,000 Total Wallet Credit (2.5x Value)",
       "75 Standard Spa Therapies",
       "+ 15 Complimentary Bonus Sessions",
       "90 Total Spa Sessions",

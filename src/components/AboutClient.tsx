@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import React from "react";
 import { SpaceGallerySection } from "./SpaceGallerySection";
@@ -106,7 +106,7 @@ export function AboutClient() {
               <p className="eyebrow">WHAT WE DO</p>
               <h2 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-normal text-[#231F1D] leading-[1.22]">
                 Rivona The House Of Wellness wasn&apos;t created to offer simple
-                therapies â€” it was created because modern life rarely gives us
+                therapies — it was created because modern life rarely gives us
                 permission to slow down.
               </h2>
 

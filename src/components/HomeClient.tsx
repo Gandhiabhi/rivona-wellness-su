@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import React from "react";
 import Link from "next/link";
@@ -40,7 +40,7 @@ export function HomeClient() {
               </h2>
               <p className="text-base sm:text-lg text-[#6E635D] leading-relaxed">
                 Rivona The House Of Wellness is a quiet urban sanctuary built on a
-                single belief â€” the body heals best when nurtured by what the
+                single belief — the body heals best when nurtured by what the
                 earth provides. Mineral clays, botanical herbs, and cold-pressed
                 essential oils, tailored to your body in the first five minutes
                 of your visit.
@@ -177,7 +177,7 @@ export function HomeClient() {
                 />
                 <div className="absolute bottom-4 left-4 rounded-full border border-[#EFE6DA] bg-white/90 backdrop-blur-md px-4 py-1.5 shadow-xs">
                   <p className="text-[10px] font-medium tracking-[0.16em] uppercase text-[#C17B70]">
-                    Botanical Precision Â· Trace Minerals &amp; Oils
+                    Botanical Precision · Trace Minerals &amp; Oils
                   </p>
                 </div>
               </div>

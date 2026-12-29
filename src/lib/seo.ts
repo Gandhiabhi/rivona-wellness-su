@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { SITE_CONFIG } from "./site";
 
 interface SeoOptions {
@@ -35,7 +35,7 @@ export function buildPageMetadata({
           url: ogImage,
           width: 1600,
           height: 1066,
-          alt: `${SITE_CONFIG.brandName} â€” ${title}`,
+          alt: `${SITE_CONFIG.brandName} — ${title}`,
         },
       ],
     },

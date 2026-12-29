@@ -18,7 +18,13 @@ import {
   getServiceBySlug,
   getServicesByCategory,
 } from "@/data/services";
-import { CONTACT_FAQS, SITE_CONFIG, pushGtmEvent } from "@/lib/site";
+import {
+  CONTACT_FAQS,
+  RESERVATION_STORAGE_KEY,
+  SITE_CONFIG,
+  pushGoogleAndMetaLeadEvents,
+  type ReservationSubmission,
+} from "@/lib/site";
 import { InstagramFeedSection } from "./InstagramFeedSection";
 import { EDITORIAL_EASE, FadeUp } from "./MotionPrimitives";
 
@@ -35,9 +41,9 @@ const COUNTRY_CODES = [
 ];
 
 const TIME_SLOTS = [
-  "Morning (11:00 AM â€“ 1:00 PM)",
-  "Afternoon (1:00 PM â€“ 5:00 PM)",
-  "Evening (5:00 PM â€“ 9:00 PM)",
+  "Morning (11:00 AM – 1:00 PM)",
+  "Afternoon (1:00 PM – 5:00 PM)",
+  "Evening (5:00 PM – 9:00 PM)",
 ];
 
 interface FormErrors {
@@ -87,7 +93,7 @@ export function ContactClient() {
 
     const digitsOnly = phone.replace(/\D/g, "");
     if (digitsOnly.length < 6 || digitsOnly.length > 12) {
-      nextErrors.phone = "Please enter a valid 6â€“12 digit phone number.";
+      nextErrors.phone = "Please enter a valid 6–12 digit phone number.";
     }
 
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -113,33 +119,62 @@ export function ContactClient() {
     setErrors({});
     setSubmitting(true);
 
-    pushGtmEvent("form_submission_success", {
-      form_name: "reservation_request",
+    const matchedService = SPA_SERVICES.find((s) => s.title === experience);
+    const numericPrice = matchedService?.rates?.[0]?.price
+      ? Number(matchedService.rates[0].price.replace(/[^\d]/g, "")) || 0
+      : 0;
+    const bookingRef = `RIV-${Math.random()
+      .toString(36)
+      .substring(2, 8)
+      .toUpperCase()}`;
+
+    const submission: ReservationSubmission = {
+      bookingRef,
+      fullName: fullName.trim(),
+      countryCode,
+      phone: phone.replace(/\D/g, ""),
+      email: email.trim(),
       experience,
-      preferred_date: preferredDate,
-      preferred_time: preferredTime,
-    });
+      category: matchedService?.category ?? "SPA THERAPY",
+      value: numericPrice,
+      preferredDate,
+      preferredTime,
+      message: message.trim(),
+      submittedAt: new Date().toISOString(),
+      tracked: true,
+    };
+
+    try {
+      window.sessionStorage.setItem(
+        RESERVATION_STORAGE_KEY,
+        JSON.stringify(submission)
+      );
+    } catch {
+      // Ignore storage restrictions
+    }
+
+    pushGoogleAndMetaLeadEvents(submission);
 
     window.setTimeout(() => {
       router.push("/thank-you");
-    }, 450);
+    }, 350);
   };
 
   return (
     <>
-      {/* Reception Hero Showcase (image-only, zero text overlay) */}
+      {/* Reception Hero Showcase (image-only, uncropped full 3:2 frame) */}
       <section
         aria-label="Rivona Reception Sanctuary"
         className="bg-[#FBF8F4] pt-24 pb-8 sm:pt-28 sm:pb-12 border-b border-[#EFE6DA]"
       >
         <h1 className="sr-only">Plan Your Visit</h1>
-        <div className="w-full max-w-[1380px] mx-auto px-4 sm:px-6 md:px-10">
+        <div className="w-full max-w-[1040px] mx-auto px-4 sm:px-6 md:px-10">
           <FadeUp>
-            <div className="relative w-full aspect-[3/2] max-h-[76vh] overflow-hidden rounded-[1.75rem] sm:rounded-[2.25rem] border border-[#DFC7A9] bg-[#F3E9DC] shadow-[0_24px_65px_rgba(35,31,29,0.1)]">
+            <div className="overflow-hidden rounded-[1.75rem] sm:rounded-[2.25rem] border border-[#DFC7A9] bg-[#F3E9DC] shadow-[0_24px_65px_rgba(35,31,29,0.1)]">
               <img
                 src="/images/lounge-moment.jpg"
-                alt="Take a moment. You deserve it. — Rivona The House Of Wellness reception lounge"
-                className="h-full w-full object-cover object-center"
+                alt="Take a moment. You deserve it. - Rivona The House Of Wellness reception lounge"
+                className="block w-full h-auto"
               />
             </div>
           </FadeUp>
@@ -445,7 +480,7 @@ export function ContactClient() {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-[0.14em] uppercase text-[#C17B70] hover:text-[#A8645A]"
                     >
-                      <span>Directions â†’</span>
+                      <span>Directions →</span>
                       <ArrowUpRight className="h-3.5 w-3.5" />
                     </a>
                   </div>

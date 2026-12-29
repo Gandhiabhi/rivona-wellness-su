@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import React, { useRef } from "react";
 import Link from "next/link";
@@ -99,7 +99,7 @@ export function ReservationsCtaSection() {
             />
             <div className="relative z-10 flex flex-col items-center justify-center text-center w-[82vw] max-w-[460px] aspect-square rounded-full border border-[#E3CBAB]/55 bg-[#231F1D]/25 backdrop-blur-sm px-6 sm:px-10">
               <p className="text-xs tracking-[0.24em] uppercase text-[#E3CBAB]">
-                RIVONA THE HOUSE OF WELLNESS Â· SURAT
+                RIVONA THE HOUSE OF WELLNESS · SURAT
               </p>
               <h2 className="mt-4 font-display text-4xl sm:text-5xl md:text-6xl font-medium leading-[1.08] text-white">
                 Give Yourself
@@ -175,7 +175,7 @@ export function ReservationsCtaSection() {
             style={{ color: eyebrowColor }}
             className="text-[11px] sm:text-xs font-medium tracking-[0.24em] uppercase"
           >
-            RIVONA THE HOUSE OF WELLNESS Â· SURAT
+            RIVONA THE HOUSE OF WELLNESS · SURAT
           </motion.p>
 
           <motion.h2
