@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ChevronDown, Menu, Phone, X } from "lucide-react";
 import { BrandLogo } from "./BrandLogo";
@@ -30,6 +30,7 @@ const EXPERIENCE_LINKS = [
 
 export function SiteNav() {
   const pathname = usePathname();
+  const router = useRouter();
   const isHome = pathname === "/";
   const prefersReduced = useReducedMotion();
 
@@ -46,6 +47,18 @@ export function SiteNav() {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  useEffect(() => {
+    const routes = ["/", "/about", "/services", "/gallery", "/contact"];
+    const timer = window.setTimeout(() => {
+      routes.forEach((route) => {
+        if (route !== pathname) {
+          router.prefetch(route);
+        }
+      });
+    }, 150);
+    return () => window.clearTimeout(timer);
+  }, [pathname, router]);
 
   useEffect(() => {
     setMobileOpen(false);
@@ -100,10 +113,10 @@ export function SiteNav() {
             aria-label="Primary Navigation"
             className="hidden lg:flex items-center gap-8"
           >
-            <Link href="/" className={navLinkClass(pathname === "/")}>
+            <Link href="/" prefetch={true} className={navLinkClass(pathname === "/")}>
               Home
             </Link>
-            <Link href="/about" className={navLinkClass(pathname === "/about")}>
+            <Link href="/about" prefetch={true} className={navLinkClass(pathname === "/about")}>
               About
             </Link>
 
@@ -116,6 +129,7 @@ export function SiteNav() {
               <div className="inline-flex items-center gap-1">
                 <Link
                   href="/services"
+                  prefetch={true}
                   className={navLinkClass(pathname === "/services")}
                 >
                   Experiences
@@ -175,12 +189,14 @@ export function SiteNav() {
 
             <Link
               href="/gallery"
+              prefetch={true}
               className={navLinkClass(pathname === "/gallery")}
             >
               Gallery
             </Link>
             <Link
               href="/contact"
+              prefetch={true}
               className={navLinkClass(pathname === "/contact")}
             >
               Contact

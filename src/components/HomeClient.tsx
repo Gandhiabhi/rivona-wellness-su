@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React from "react";
 import Link from "next/link";
@@ -40,7 +40,7 @@ export function HomeClient() {
               </h2>
               <p className="text-base sm:text-lg text-[#6E635D] leading-relaxed">
                 Rivona The House Of Wellness is a quiet urban sanctuary built on a
-                single belief — the body heals best when nurtured by what the
+                single belief â€” the body heals best when nurtured by what the
                 earth provides. Mineral clays, botanical herbs, and cold-pressed
                 essential oils, tailored to your body in the first five minutes
                 of your visit.
@@ -60,7 +60,7 @@ export function HomeClient() {
               <div className="grid grid-cols-12 gap-4 items-center">
                 <div className="col-span-7 overflow-hidden rounded-3xl border border-[#EFE6DA] bg-[#FBF8F4] aspect-[4/5] group">
                   <img
-                    src="/images/reception-interior.png"
+                    src="/images/reception-interior.jpg"
                     alt="Rivona The House Of Wellness warm backlit stone reception desk"
                     className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                   />
@@ -68,7 +68,7 @@ export function HomeClient() {
                 <div className="col-span-5 space-y-4">
                   <div className="overflow-hidden rounded-3xl border border-[#EFE6DA] bg-[#FBF8F4] aspect-square group">
                     <img
-                      src="/images/wellness-shelves.png"
+                      src="/images/wellness-shelves.jpg"
                       alt="Botanical oils and natural mineral formulations at Rivona"
                       className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                     />
@@ -170,14 +170,14 @@ export function HomeClient() {
             <FadeUp className="lg:col-span-6 order-2 lg:order-1">
               <div className="relative overflow-hidden rounded-[2rem] border border-[#EFE6DA] bg-[#FBF8F4] aspect-[4/4] group">
                 <img
-                  src="/images/sculpted-ceiling-suite.png"
+                  src="/images/sculpted-ceiling-suite.jpg"
                   alt="Skin care and relaxation sanctuary suite at Rivona The House Of Wellness"
                   loading="lazy"
                   className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                 />
                 <div className="absolute bottom-4 left-4 rounded-full border border-[#EFE6DA] bg-white/90 backdrop-blur-md px-4 py-1.5 shadow-xs">
                   <p className="text-[10px] font-medium tracking-[0.16em] uppercase text-[#C17B70]">
-                    Botanical Precision · Trace Minerals &amp; Oils
+                    Botanical Precision Â· Trace Minerals &amp; Oils
                   </p>
                 </div>
               </div>

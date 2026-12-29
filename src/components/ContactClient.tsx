@@ -35,9 +35,9 @@ const COUNTRY_CODES = [
 ];
 
 const TIME_SLOTS = [
-  "Morning (11:00 AM – 1:00 PM)",
-  "Afternoon (1:00 PM – 5:00 PM)",
-  "Evening (5:00 PM – 9:00 PM)",
+  "Morning (11:00 AM â€“ 1:00 PM)",
+  "Afternoon (1:00 PM â€“ 5:00 PM)",
+  "Evening (5:00 PM â€“ 9:00 PM)",
 ];
 
 interface FormErrors {
@@ -87,7 +87,7 @@ export function ContactClient() {
 
     const digitsOnly = phone.replace(/\D/g, "");
     if (digitsOnly.length < 6 || digitsOnly.length > 12) {
-      nextErrors.phone = "Please enter a valid 6–12 digit phone number.";
+      nextErrors.phone = "Please enter a valid 6â€“12 digit phone number.";
     }
 
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -127,19 +127,21 @@ export function ContactClient() {
 
   return (
     <>
-      {/* Hero */}
-      <section className="bg-[#FBF8F4] pt-36 pb-16 md:pt-44 md:pb-24 border-b border-[#EFE6DA]">
-        <div className="rivona-container">
-          <FadeUp className="max-w-3xl space-y-5">
-            <p className="eyebrow">YOUR VISIT BEGINS HERE</p>
-            <h1 className="font-display text-5xl sm:text-6xl lg:text-[4.25rem] font-normal text-[#231F1D] leading-[1.08]">
-              Plan Your <span className="italic text-[#C17B70]">Visit</span>
-            </h1>
-            <p className="text-base sm:text-lg text-[#6E635D] leading-relaxed">
-              Whether you&apos;re planning a quiet escape, a couple&apos;s
-              retreat, or a moment of self-care, we look forward to welcoming
-              you.
-            </p>
+      {/* Reception Hero Showcase (image-only, zero text overlay) */}
+      <section
+        aria-label="Rivona Reception Sanctuary"
+        className="bg-[#FBF8F4] pt-24 pb-8 sm:pt-28 sm:pb-12 border-b border-[#EFE6DA]"
+      >
+        <h1 className="sr-only">Plan Your Visit</h1>
+        <div className="w-full max-w-[1380px] mx-auto px-4 sm:px-6 md:px-10">
+          <FadeUp>
+            <div className="relative w-full aspect-[3/2] max-h-[76vh] overflow-hidden rounded-[1.75rem] sm:rounded-[2.25rem] border border-[#DFC7A9] bg-[#F3E9DC] shadow-[0_24px_65px_rgba(35,31,29,0.1)]">
+              <img
+                src="/images/lounge-moment.jpg"
+                alt="Take a moment. You deserve it. — Rivona The House Of Wellness reception lounge"
+                className="h-full w-full object-cover object-center"
+              />
+            </div>
           </FadeUp>
         </div>
       </section>
@@ -443,7 +445,7 @@ export function ContactClient() {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-[0.14em] uppercase text-[#C17B70] hover:text-[#A8645A]"
                     >
-                      <span>Directions →</span>
+                      <span>Directions â†’</span>
                       <ArrowUpRight className="h-3.5 w-3.5" />
                     </a>
                   </div>
@@ -475,11 +477,11 @@ export function ContactClient() {
                 </div>
               </div>
 
-              {/* Architectural Sanctuary Preview */}
+              {/* Architectural Reception Desk Preview */}
               <div className="overflow-hidden rounded-3xl border border-[#EFE6DA] bg-[#FBF8F4] aspect-[16/10] group">
                 <img
-                  src="/images/lounge-moment.png"
-                  alt="Take a moment lounge at Rivona The House Of Wellness Surat"
+                  src="/images/reception-interior.jpg"
+                  alt="Rivona The House Of Wellness reception desk in Surat"
                   loading="lazy"
                   className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                 />

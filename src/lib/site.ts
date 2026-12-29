@@ -1,4 +1,4 @@
-export const SITE_CONFIG = {
+﻿export const SITE_CONFIG = {
   brandName: "Rivona The House Of Wellness | Surat",
   shortName: "Rivona",
   tagline: "THE HOUSE OF WELLNESS",
@@ -10,8 +10,8 @@ export const SITE_CONFIG = {
   address:
     "Third Floor, Aakash Retail, Shop No 301, 302, NM Mavani Rd, Vesu, Surat, Gujarat 395007",
   shortAddress: "Vesu, Surat",
-  hours: "Open daily · 11:00 AM – 9:00 PM",
-  hoursCompact: "11 AM — 09 PM",
+  hours: "Open daily Â· 11:00 AM â€“ 9:00 PM",
+  hoursCompact: "11 AM â€” 09 PM",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Third+Floor+Aakash+Retail+Shop+No+301+302+NM+Mavani+Rd+Vesu+Surat+Gujarat+395007",
   logoPath: "/images/rivona-logo.png",
@@ -27,7 +27,7 @@ export const SITE_CONFIG = {
 
 export const HERO_YOUTUBE_VIDEO_ID = "yDBW3uWHqEg";
 
-export const HERO_FALLBACK_POSTER = "/images/lobby-corridor.png";
+export const HERO_FALLBACK_POSTER = "/images/lobby-corridor.jpg";
 
 export interface HeroSlide {
   id: string;
@@ -51,7 +51,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     id: "rediscover-balance",
     h1: "REDISCOVER BALANCE",
     subtitle:
-      "Personalised body, scalp, and skin rituals tailored to your week — designed to quiet the mind and restore energy.",
+      "Personalised body, scalp, and skin rituals tailored to your week â€” designed to quiet the mind and restore energy.",
   },
 ];
 
@@ -78,11 +78,11 @@ export const DAY_SPA_SCHEMA = {
   "@type": "DaySpa",
   name: SITE_CONFIG.brandName,
   url: SITE_CONFIG.url,
-  image: `${SITE_CONFIG.url}/images/lobby-corridor.png`,
+  image: `${SITE_CONFIG.url}/images/lobby-corridor.jpg`,
   logo: `${SITE_CONFIG.url}/images/rivona-logo.png`,
   telephone: SITE_CONFIG.phone,
   email: SITE_CONFIG.email,
-  priceRange: "₹₹₹",
+  priceRange: "â‚¹â‚¹â‚¹",
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
@@ -128,42 +128,42 @@ export const SPACE_TILES: SpaceTile[] = [
     id: "spa-hallway-sanctuary",
     title: "Spa Hallway Sanctuary",
     alt: "Warm architectural spa hallway with ambient sconce lighting and archways at Rivona The House Of Wellness",
-    image: "/images/lobby-corridor.png",
+    image: "/images/lobby-corridor.jpg",
     gridClass: "md:col-span-7 md:row-span-2 aspect-[16/10] md:aspect-auto md:min-h-[420px]",
   },
   {
     id: "hydro-bath-suite",
     title: "Hydro Bath Suite",
     alt: "Private luxury therapy room equipped with a hydro bath tub at Rivona The House Of Wellness",
-    image: "/images/hydro-bath-suite.png",
+    image: "/images/hydro-bath-suite.jpg",
     gridClass: "md:col-span-5 aspect-[4/3] md:aspect-auto md:min-h-[200px]",
   },
   {
     id: "warm-wellness-lounge",
     title: "Warm Wellness Lounge",
     alt: "Peaceful lounge interior designed with warm earth tones, soft plaster curves, and ambient lighting",
-    image: "/images/lounge-moment.png",
+    image: "/images/lounge-moment.jpg",
     gridClass: "md:col-span-5 aspect-[4/3] md:aspect-auto md:min-h-[200px]",
   },
   {
     id: "red-arch-bar-interior",
     title: "Red Arch Bar Interior",
     alt: "Dramatic architectural bar interior featuring warm terracotta arches and glowing ambient accents",
-    image: "/images/amber-bar.png",
+    image: "/images/amber-bar.jpg",
     gridClass: "md:col-span-4 aspect-[4/3] md:aspect-[4/4]",
   },
   {
     id: "jacuzzi-hydro-suite",
     title: "Jacuzzi Hydro Suite",
     alt: "Private Jacuzzi hydrotherapy suite designed for deep thermal muscle relaxation",
-    image: "/images/jacuzzi-hydro-suite.png",
+    image: "/images/jacuzzi-hydro-suite.jpg",
     gridClass: "md:col-span-4 aspect-[4/3] md:aspect-[4/4]",
   },
   {
     id: "massage-therapy-room",
     title: "Massage Therapy Room",
     alt: "Pristine white linens, plush towels, and warm oil warmers prepared before each guest",
-    image: "/images/canopy-treatment-room.png",
+    image: "/images/canopy-treatment-room.jpg",
     gridClass: "md:col-span-4 aspect-[4/3] md:aspect-[4/4]",
   },
 ];
@@ -181,28 +181,28 @@ export const GUEST_STORIES: GuestStory[] = [
     author: "Priya Mehta",
     quote:
       "I booked a massage. I left feeling like I'd been away for the weekend.",
-    label: "Verified Google Review · Surat",
+    label: "Verified Google Review Â· Surat",
   },
   {
     id: "aarav-meher",
     author: "Aarav & Meher",
     quote:
       "We came in after weeks of continuous travel. It felt like a five-star retreat, quietly, in our own city.",
-    label: "Verified Google Review · Surat",
+    label: "Verified Google Review Â· Surat",
   },
   {
     id: "devang-patel",
     author: "Devang Patel",
     quote:
       "I've been to spas across Mumbai and Bangalore. This is the first space where I truly put my phone away.",
-    label: "Verified Google Review · Surat",
+    label: "Verified Google Review Â· Surat",
   },
   {
     id: "ananya-sharma",
     author: "Ananya Sharma",
     quote:
-      "The room, the lighting, the warm tea afterwards — every detail is chosen to make you feel cared for.",
-    label: "Verified Google Review · Surat",
+      "The room, the lighting, the warm tea afterwards â€” every detail is chosen to make you feel cared for.",
+    label: "Verified Google Review Â· Surat",
   },
 ];
 
@@ -219,10 +219,10 @@ export const MEMBERSHIP_PLANS: MembershipPlan[] = [
   {
     id: "silver",
     name: "Silver Membership",
-    investment: "₹50,000 / investment",
-    walletCredit: "₹1,20,000 WALLET CREDIT",
+    investment: "â‚¹50,000 / investment",
+    walletCredit: "â‚¹1,20,000 WALLET CREDIT",
     features: [
-      "₹1,20,000 Total Wallet Credit (2.4x Value)",
+      "â‚¹1,20,000 Total Wallet Credit (2.4x Value)",
       "16 Standard Spa Therapies",
       "+ 4 Complimentary Bonus Sessions",
       "20 Total Spa Sessions",
@@ -232,11 +232,11 @@ export const MEMBERSHIP_PLANS: MembershipPlan[] = [
   {
     id: "gold",
     name: "Gold Membership",
-    investment: "₹1,00,000 / investment",
-    walletCredit: "₹2,50,000 WALLET CREDIT",
+    investment: "â‚¹1,00,000 / investment",
+    walletCredit: "â‚¹2,50,000 WALLET CREDIT",
     popular: true,
     features: [
-      "₹2,50,000 Total Wallet Credit (2.5x Value)",
+      "â‚¹2,50,000 Total Wallet Credit (2.5x Value)",
       "32 Standard Spa Therapies",
       "+ 10 Complimentary Bonus Sessions",
       "42 Total Spa Sessions",
@@ -247,10 +247,10 @@ export const MEMBERSHIP_PLANS: MembershipPlan[] = [
   {
     id: "platinum",
     name: "Platinum Membership",
-    investment: "₹2,00,000 / investment",
-    walletCredit: "₹5,00,000 WALLET CREDIT",
+    investment: "â‚¹2,00,000 / investment",
+    walletCredit: "â‚¹5,00,000 WALLET CREDIT",
     features: [
-      "₹5,00,000 Total Wallet Credit (2.5x Value)",
+      "â‚¹5,00,000 Total Wallet Credit (2.5x Value)",
       "75 Standard Spa Therapies",
       "+ 15 Complimentary Bonus Sessions",
       "90 Total Spa Sessions",
@@ -290,27 +290,27 @@ export const CONTACT_FAQS: FaqItem[] = [
 
 export const INSTAGRAM_STRIP_IMAGES = [
   {
-    src: "/images/reception-interior.png",
+    src: "/images/reception-interior.jpg",
     alt: "Rivona The House Of Wellness reception sanctuary",
   },
   {
-    src: "/images/lounge-moment.png",
+    src: "/images/lounge-moment.jpg",
     alt: "Take a moment lounge at Rivona The House Of Wellness",
   },
   {
-    src: "/images/amber-bar.png",
+    src: "/images/amber-bar.jpg",
     alt: "Amber herbal tea and wellness bar at Rivona",
   },
   {
-    src: "/images/canopy-treatment-room.png",
+    src: "/images/canopy-treatment-room.jpg",
     alt: "Canopy therapy suite at Rivona The House Of Wellness",
   },
   {
-    src: "/images/wellness-shelves.png",
+    src: "/images/wellness-shelves.jpg",
     alt: "Botanical oils and elixirs on warm illuminated shelves",
   },
   {
-    src: "/images/jacuzzi-hydro-suite.png",
+    src: "/images/jacuzzi-hydro-suite.jpg",
     alt: "Private Jacuzzi suite at Rivona The House Of Wellness",
   },
 ];

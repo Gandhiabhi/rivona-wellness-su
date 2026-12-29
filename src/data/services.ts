@@ -1,4 +1,4 @@
-export type ServiceCategory =
+﻿export type ServiceCategory =
   | "BASIC THERAPY"
   | "PREMIUM THERAPY"
   | "BEAUTY THERAPY"
@@ -34,10 +34,10 @@ export const SPA_SERVICES: SpaService[] = [
     title: "Aromatherapy Massage",
     category: "BASIC THERAPY",
     rates: [
-      { label: "60 Min", price: "₹4,500" },
-      { label: "90 Min", price: "₹6,000" },
+      { label: "60 Min", price: "â‚¹4,500" },
+      { label: "90 Min", price: "â‚¹6,000" },
     ],
-    priceSummary: "60 Min: ₹4,500 · 90 Min: ₹6,000",
+    priceSummary: "60 Min: â‚¹4,500 Â· 90 Min: â‚¹6,000",
     description:
       "Aromatherapy Massage uses soothing essential oils to relax your mind and body. It helps reduce stress, improve mood, and promote deep relaxation.",
     highlights: [
@@ -45,17 +45,17 @@ export const SPA_SERVICES: SpaService[] = [
       "Mood & stress balance",
       "60 & 90 min options",
     ],
-    image: "/images/wellness-shelves.png",
+    image: "/images/wellness-shelves.jpg",
   },
   {
     slug: "swedish-massage",
     title: "Swedish Massage",
     category: "BASIC THERAPY",
     rates: [
-      { label: "60 Min", price: "₹5,500" },
-      { label: "90 Min", price: "₹7,500" },
+      { label: "60 Min", price: "â‚¹5,500" },
+      { label: "90 Min", price: "â‚¹7,500" },
     ],
-    priceSummary: "60 Min: ₹5,500 · 90 Min: ₹7,500",
+    priceSummary: "60 Min: â‚¹5,500 Â· 90 Min: â‚¹7,500",
     description:
       "Swedish Massage uses gentle, long strokes to relax muscles and improve circulation. It helps reduce stress, ease tension, and promote full-body relaxation.",
     highlights: [
@@ -63,17 +63,17 @@ export const SPA_SERVICES: SpaService[] = [
       "Circulation boost",
       "Full-body relaxation",
     ],
-    image: "/images/sanctuary-suite.png",
+    image: "/images/sanctuary-suite.jpg",
   },
   {
     slug: "balinese-massage",
     title: "Balinese Massage",
     category: "BASIC THERAPY",
     rates: [
-      { label: "60 Min", price: "₹5,500" },
-      { label: "90 Min", price: "₹7,500" },
+      { label: "60 Min", price: "â‚¹5,500" },
+      { label: "90 Min", price: "â‚¹7,500" },
     ],
-    priceSummary: "60 Min: ₹5,500 · 90 Min: ₹7,500",
+    priceSummary: "60 Min: â‚¹5,500 Â· 90 Min: â‚¹7,500",
     description:
       "Balinese Massage uses gentle pressure and aromatherapy to relax the body. It relieves tension and improves overall balance.",
     highlights: [
@@ -81,17 +81,17 @@ export const SPA_SERVICES: SpaService[] = [
       "Aromatherapy elements",
       "Holistic tension relief",
     ],
-    image: "/images/canopy-treatment-room.png",
+    image: "/images/canopy-treatment-room.jpg",
   },
   {
     slug: "deep-tissue-massage",
     title: "Deep Tissue Massage",
     category: "BASIC THERAPY",
     rates: [
-      { label: "60 Min", price: "₹7,000" },
-      { label: "90 Min", price: "₹9,000" },
+      { label: "60 Min", price: "â‚¹7,000" },
+      { label: "90 Min", price: "â‚¹9,000" },
     ],
-    priceSummary: "60 Min: ₹7,000 · 90 Min: ₹9,000",
+    priceSummary: "60 Min: â‚¹7,000 Â· 90 Min: â‚¹9,000",
     description:
       "Deep Tissue Massage targets deeper muscle layers to release tight knots. It helps reduce chronic pain and improves muscle flexibility.",
     highlights: [
@@ -99,17 +99,17 @@ export const SPA_SERVICES: SpaService[] = [
       "Chronic pain relief",
       "Improved muscle flexibility",
     ],
-    image: "/images/golden-glow-room.png",
+    image: "/images/golden-glow-room.jpg",
   },
   {
     slug: "traditional-thai-massage",
     title: "Traditional Thai Massage",
     category: "BASIC THERAPY",
     rates: [
-      { label: "60 Min", price: "₹3,500" },
-      { label: "90 Min", price: "₹5,000" },
+      { label: "60 Min", price: "â‚¹3,500" },
+      { label: "90 Min", price: "â‚¹5,000" },
     ],
-    priceSummary: "60 Min: ₹3,500 · 90 Min: ₹5,000",
+    priceSummary: "60 Min: â‚¹3,500 Â· 90 Min: â‚¹5,000",
     description:
       "Traditional Thai Massage uses stretching and pressure techniques to relax the body. It improves flexibility, relieves tension, and boosts energy flow.",
     highlights: [
@@ -117,17 +117,17 @@ export const SPA_SERVICES: SpaService[] = [
       "Energy flow revival",
       "Joint flexibility boost",
     ],
-    image: "/images/sculpted-ceiling-suite.png",
+    image: "/images/sculpted-ceiling-suite.jpg",
   },
   {
     slug: "lomi-lomi-massage",
     title: "Lomi Lomi Massage",
     category: "BASIC THERAPY",
     rates: [
-      { label: "60 Min", price: "₹6,000" },
-      { label: "90 Min", price: "₹8,500" },
+      { label: "60 Min", price: "â‚¹6,000" },
+      { label: "90 Min", price: "â‚¹8,500" },
     ],
-    priceSummary: "60 Min: ₹6,000 · 90 Min: ₹8,500",
+    priceSummary: "60 Min: â‚¹6,000 Â· 90 Min: â‚¹8,500",
     description:
       "Lomi Lomi Massage uses long, flowing strokes to calm the body and mind. It promotes deep relaxation and emotional balance.",
     highlights: [
@@ -135,17 +135,17 @@ export const SPA_SERVICES: SpaService[] = [
       "Emotional balance",
       "Deep mind-body calm",
     ],
-    image: "/images/hydro-bath-suite.png",
+    image: "/images/hydro-bath-suite.jpg",
   },
   {
     slug: "sports-massage",
     title: "Sports Massage",
     category: "BASIC THERAPY",
     rates: [
-      { label: "60 Min", price: "₹7,500" },
-      { label: "90 Min", price: "₹9,500" },
+      { label: "60 Min", price: "â‚¹7,500" },
+      { label: "90 Min", price: "â‚¹9,500" },
     ],
-    priceSummary: "60 Min: ₹7,500 · 90 Min: ₹9,500",
+    priceSummary: "60 Min: â‚¹7,500 Â· 90 Min: â‚¹9,500",
     description:
       "Sports Massage targets tense muscles caused by physical activity. It helps improve performance, reduce pain, and speed up recovery.",
     highlights: [
@@ -153,17 +153,17 @@ export const SPA_SERVICES: SpaService[] = [
       "Targeted muscle release",
       "Performance enhancement",
     ],
-    image: "/images/sanctuary-suite.png",
+    image: "/images/sanctuary-suite.jpg",
   },
   {
     slug: "foot-massage",
     title: "Foot Massage",
     category: "BASIC THERAPY",
     rates: [
-      { label: "60 Min", price: "₹2,500" },
-      { label: "90 Min", price: "₹3,500" },
+      { label: "60 Min", price: "â‚¹2,500" },
+      { label: "90 Min", price: "â‚¹3,500" },
     ],
-    priceSummary: "60 Min: ₹2,500 · 90 Min: ₹3,500",
+    priceSummary: "60 Min: â‚¹2,500 Â· 90 Min: â‚¹3,500",
     description:
       "Foot Massage applies pressure to specific points on the feet to relax the whole body. It improves circulation, reduces stress, and relieves foot pain.",
     highlights: [
@@ -171,17 +171,17 @@ export const SPA_SERVICES: SpaService[] = [
       "Circulation boost",
       "Foot pain & stress relief",
     ],
-    image: "/images/lounge-moment.png",
+    image: "/images/lounge-moment.jpg",
   },
   {
     slug: "back-massage",
     title: "Back Massage",
     category: "BASIC THERAPY",
     rates: [
-      { label: "60 Min", price: "₹4,000" },
-      { label: "90 Min", price: "₹5,000" },
+      { label: "60 Min", price: "â‚¹4,000" },
+      { label: "90 Min", price: "â‚¹5,000" },
     ],
-    priceSummary: "60 Min: ₹4,000 · 90 Min: ₹5,000",
+    priceSummary: "60 Min: â‚¹4,000 Â· 90 Min: â‚¹5,000",
     description:
       "Back Massage focuses on the upper, mid, and lower back to release tight muscles. It reduces pain, eases tension, and promotes relaxation.",
     highlights: [
@@ -189,7 +189,7 @@ export const SPA_SERVICES: SpaService[] = [
       "Tight muscle release",
       "Spinal tension relief",
     ],
-    image: "/images/golden-glow-room.png",
+    image: "/images/golden-glow-room.jpg",
   },
 
   // PREMIUM THERAPY (8)
@@ -197,8 +197,8 @@ export const SPA_SERVICES: SpaService[] = [
     slug: "hot-stone-massage-premium",
     title: "Hot Stone Massage",
     category: "PREMIUM THERAPY",
-    rates: [{ label: "90 Min", price: "₹10,500" }],
-    priceSummary: "90 Min: ₹10,500",
+    rates: [{ label: "90 Min", price: "â‚¹10,500" }],
+    priceSummary: "90 Min: â‚¹10,500",
     description:
       "Hot Stone Massage uses warm, smooth stones to relax deep muscles. It melts tension, boosts circulation, and calms the mind.",
     highlights: [
@@ -206,14 +206,14 @@ export const SPA_SERVICES: SpaService[] = [
       "Deep muscular relaxation",
       "Circulation boost",
     ],
-    image: "/images/firelight-lounge.png",
+    image: "/images/firelight-lounge.jpg",
   },
   {
     slug: "potli-massage",
     title: "Potli Massage",
     category: "PREMIUM THERAPY",
-    rates: [{ label: "90 Min", price: "₹8,000" }],
-    priceSummary: "90 Min: ₹8,000",
+    rates: [{ label: "90 Min", price: "â‚¹8,000" }],
+    priceSummary: "90 Min: â‚¹8,000",
     description:
       "Potli Massage uses warm herbal pouches to soothe the body. It relieves pain, improves circulation, and relaxes stiff muscles.",
     highlights: [
@@ -221,14 +221,14 @@ export const SPA_SERVICES: SpaService[] = [
       "Stiff muscle relief",
       "Joint pain reduction",
     ],
-    image: "/images/canopy-treatment-room.png",
+    image: "/images/canopy-treatment-room.jpg",
   },
   {
     slug: "bamboo-massage",
     title: "Bamboo Massage",
     category: "PREMIUM THERAPY",
-    rates: [{ label: "90 Min", price: "₹11,000" }],
-    priceSummary: "90 Min: ₹11,000",
+    rates: [{ label: "90 Min", price: "â‚¹11,000" }],
+    priceSummary: "90 Min: â‚¹11,000",
     description:
       "Warm bamboo tools glide over the body to ease tightness. Great for improving circulation and reducing muscle soreness.",
     highlights: [
@@ -236,14 +236,14 @@ export const SPA_SERVICES: SpaService[] = [
       "Soreness reduction",
       "Deep pressure relief",
     ],
-    image: "/images/sculpted-ceiling-suite.png",
+    image: "/images/sculpted-ceiling-suite.jpg",
   },
   {
     slug: "acupressure-massage",
     title: "Acupressure Massage",
     category: "PREMIUM THERAPY",
-    rates: [{ label: "90 Min", price: "₹7,000" }],
-    priceSummary: "90 Min: ₹7,000",
+    rates: [{ label: "90 Min", price: "â‚¹7,000" }],
+    priceSummary: "90 Min: â‚¹7,000",
     description:
       "Acupressure Massage applies gentle pressure to specific energy points. It relieves pain, reduces stress, and restores natural balance.",
     highlights: [
@@ -251,14 +251,14 @@ export const SPA_SERVICES: SpaService[] = [
       "Natural balance restoration",
       "Stress & pain relief",
     ],
-    image: "/images/sanctuary-suite.png",
+    image: "/images/sanctuary-suite.jpg",
   },
   {
     slug: "shirodhara-massage",
     title: "Shirodhara Massage",
     category: "PREMIUM THERAPY",
-    rates: [{ label: "120 Min", price: "₹25,000" }],
-    priceSummary: "120 Min: ₹25,000",
+    rates: [{ label: "120 Min", price: "â‚¹25,000" }],
+    priceSummary: "120 Min: â‚¹25,000",
     description:
       "A calming Ayurvedic therapy where warm medicated oil is gently poured on the forehead to relax the mind. It helps reduce stress, improves sleep, and brings deep mental relaxation.",
     highlights: [
@@ -266,14 +266,14 @@ export const SPA_SERVICES: SpaService[] = [
       "Deep mental calm",
       "Sleep & stress improvement",
     ],
-    image: "/images/golden-glow-room.png",
+    image: "/images/golden-glow-room.jpg",
   },
   {
     slug: "special-jacuzzi",
     title: "Special Jacuzzi",
     category: "PREMIUM THERAPY",
-    rates: [{ label: "90 Min", price: "₹10,000" }],
-    priceSummary: "90 Min: ₹10,000",
+    rates: [{ label: "90 Min", price: "â‚¹10,000" }],
+    priceSummary: "90 Min: â‚¹10,000",
     description:
       "A soothing hydrotherapy experience with warm, bubbling water to relax your muscles. Perfect for deep relaxation, stress relief, and rejuvenation of mind and body.",
     highlights: [
@@ -281,14 +281,14 @@ export const SPA_SERVICES: SpaService[] = [
       "Full body rejuvenation",
       "Deep stress relief",
     ],
-    image: "/images/jacuzzi-hydro-suite.png",
+    image: "/images/jacuzzi-hydro-suite.jpg",
   },
   {
     slug: "swimming-pool",
     title: "Swimming Pool Experience",
     category: "PREMIUM THERAPY",
-    rates: [{ label: "120 Min", price: "₹15,000" }],
-    priceSummary: "120 Min: ₹15,000",
+    rates: [{ label: "120 Min", price: "â‚¹15,000" }],
+    priceSummary: "120 Min: â‚¹15,000",
     description:
       "Gentle water pressure and movement help relax muscles and ease body tension. Perfect for a refreshing, low-impact massage experience in the pool.",
     highlights: [
@@ -296,14 +296,14 @@ export const SPA_SERVICES: SpaService[] = [
       "Low-impact muscle relax",
       "Total body ease",
     ],
-    image: "/images/lobby-arched.png",
+    image: "/images/lobby-arched.jpg",
   },
   {
     slug: "special-ice-bath",
     title: "Special Ice Bath",
     category: "PREMIUM THERAPY",
-    rates: [{ label: "30 Min", price: "₹3,000" }],
-    priceSummary: "30 Min: ₹3,000",
+    rates: [{ label: "30 Min", price: "â‚¹3,000" }],
+    priceSummary: "30 Min: â‚¹3,000",
     description:
       "A cold-water immersion treatment that reduces muscle soreness, boosts recovery, and refreshes the body by improving circulation and reducing inflammation.",
     highlights: [
@@ -311,7 +311,7 @@ export const SPA_SERVICES: SpaService[] = [
       "Inflammation reduction",
       "Rapid recovery boost",
     ],
-    image: "/images/hydro-bath-suite.png",
+    image: "/images/hydro-bath-suite.jpg",
   },
 
   // BEAUTY THERAPY (7)
@@ -319,8 +319,8 @@ export const SPA_SERVICES: SpaService[] = [
     slug: "full-body-scrub",
     title: "Full Body Scrub",
     category: "BEAUTY THERAPY",
-    rates: [{ label: "60 Min", price: "₹4,000" }],
-    priceSummary: "60 Min: ₹4,000",
+    rates: [{ label: "60 Min", price: "â‚¹4,000" }],
+    priceSummary: "60 Min: â‚¹4,000",
     description:
       "A skin-exfoliating treatment that removes dead cells for smoother, brighter skin. It helps improve texture, glow, and overall skin softness.",
     highlights: [
@@ -328,14 +328,14 @@ export const SPA_SERVICES: SpaService[] = [
       "Texture & glow boost",
       "Smooth skin softness",
     ],
-    image: "/images/wellness-shelves.png",
+    image: "/images/wellness-shelves.jpg",
   },
   {
     slug: "full-body-cream-massage",
     title: "Full Body Cream Massage",
     category: "BEAUTY THERAPY",
-    rates: [{ label: "60 Min", price: "₹4,000" }],
-    priceSummary: "60 Min: ₹4,000",
+    rates: [{ label: "60 Min", price: "â‚¹4,000" }],
+    priceSummary: "60 Min: â‚¹4,000",
     description:
       "A soothing massage using rich cream to deeply moisturize and soften the skin. It enhances relaxation while improving skin texture and glow.",
     highlights: [
@@ -343,14 +343,14 @@ export const SPA_SERVICES: SpaService[] = [
       "Rich cream massage",
       "Glow & texture enhancement",
     ],
-    image: "/images/sanctuary-suite.png",
+    image: "/images/sanctuary-suite.jpg",
   },
   {
     slug: "manicure-beauty",
     title: "Manicure",
     category: "BEAUTY THERAPY",
-    rates: [{ label: "Session", price: "₹3,500" }],
-    priceSummary: "Session: ₹3,500",
+    rates: [{ label: "Session", price: "â‚¹3,500" }],
+    priceSummary: "Session: â‚¹3,500",
     description:
       "A hand and nail care treatment that cleans, shapes, and nourishes your nails. It leaves your hands soft, polished, and well-groomed.",
     highlights: [
@@ -358,14 +358,14 @@ export const SPA_SERVICES: SpaService[] = [
       "Nail shaping & nourish",
       "Soft well-groomed hands",
     ],
-    image: "/images/lounge-moment.png",
+    image: "/images/lounge-moment.jpg",
   },
   {
     slug: "pedicure-beauty",
     title: "Pedicure",
     category: "BEAUTY THERAPY",
-    rates: [{ label: "Session", price: "₹3,500" }],
-    priceSummary: "Session: ₹3,500",
+    rates: [{ label: "Session", price: "â‚¹3,500" }],
+    priceSummary: "Session: â‚¹3,500",
     description:
       "A foot care treatment that cleans, exfoliates, and softens your feet. It improves nail health and leaves your feet fresh, smooth, and relaxed.",
     highlights: [
@@ -373,14 +373,14 @@ export const SPA_SERVICES: SpaService[] = [
       "Nail health care",
       "Fresh & smooth feet",
     ],
-    image: "/images/amber-bar.png",
+    image: "/images/amber-bar.jpg",
   },
   {
     slug: "manicure-pedicure-combo",
     title: "Manicure + Pedicure",
     category: "BEAUTY THERAPY",
-    rates: [{ label: "Combo Session", price: "₹6,000" }],
-    priceSummary: "Combo Session: ₹6,000",
+    rates: [{ label: "Combo Session", price: "â‚¹6,000" }],
+    priceSummary: "Combo Session: â‚¹6,000",
     description:
       "A complete hand and foot care combo that cleans, shapes, and pampers your nails. It leaves both hands and feet soft, fresh, and beautifully groomed.",
     highlights: [
@@ -388,14 +388,14 @@ export const SPA_SERVICES: SpaService[] = [
       "Full nail pampering",
       "Beautifully groomed nails",
     ],
-    image: "/images/reception-interior.png",
+    image: "/images/reception-interior.jpg",
   },
   {
     slug: "face-massage-beauty",
     title: "Face Massage",
     category: "BEAUTY THERAPY",
-    rates: [{ label: "Session", price: "₹2,500" }],
-    priceSummary: "Session: ₹2,500",
+    rates: [{ label: "Session", price: "â‚¹2,500" }],
+    priceSummary: "Session: â‚¹2,500",
     description:
       "A soothing treatment that relaxes facial muscles and boosts blood circulation. Helps rejuvenate the skin, giving a fresh and glowing appearance.",
     highlights: [
@@ -403,17 +403,17 @@ export const SPA_SERVICES: SpaService[] = [
       "Circulation & glow boost",
       "Skin rejuvenation",
     ],
-    image: "/images/sculpted-ceiling-suite.png",
+    image: "/images/sculpted-ceiling-suite.jpg",
   },
   {
     slug: "candle-massage-beauty",
     title: "Candle Massage",
     category: "BEAUTY THERAPY",
     rates: [
-      { label: "60 Min", price: "₹8,000" },
-      { label: "90 Min", price: "₹10,000" },
+      { label: "60 Min", price: "â‚¹8,000" },
+      { label: "90 Min", price: "â‚¹10,000" },
     ],
-    priceSummary: "60 Min: ₹8,000 · 90 Min: ₹10,000",
+    priceSummary: "60 Min: â‚¹8,000 Â· 90 Min: â‚¹10,000",
     description:
       "A warm, aromatic massage using melted candle wax to deeply relax the body. Nourishes the skin while easing stress and muscle tension.",
     highlights: [
@@ -421,7 +421,7 @@ export const SPA_SERVICES: SpaService[] = [
       "Deep skin nourishment",
       "Stress & tension relief",
     ],
-    image: "/images/firelight-lounge.png",
+    image: "/images/firelight-lounge.jpg",
   },
 
   // COUPLE THERAPY (2)
@@ -430,10 +430,10 @@ export const SPA_SERVICES: SpaService[] = [
     title: "Couple Massage",
     category: "COUPLE THERAPY",
     rates: [
-      { label: "60 Min", price: "₹8,000" },
-      { label: "90 Min", price: "₹10,000" },
+      { label: "60 Min", price: "â‚¹8,000" },
+      { label: "90 Min", price: "â‚¹10,000" },
     ],
-    priceSummary: "60 Min: ₹8,000 · 90 Min: ₹10,000",
+    priceSummary: "60 Min: â‚¹8,000 Â· 90 Min: â‚¹10,000",
     description:
       "A relaxing massage experience enjoyed side-by-side with your partner. Perfect for bonding, unwinding, and sharing calm moments together.",
     highlights: [
@@ -441,17 +441,17 @@ export const SPA_SERVICES: SpaService[] = [
       "Partner bonding & unwinding",
       "Calm shared sanctuary setting",
     ],
-    image: "/images/couple-suite-jacuzzi.png",
+    image: "/images/couple-suite-jacuzzi.jpg",
   },
   {
     slug: "special-couple-massage",
     title: "Special Couple Massage",
     category: "COUPLE THERAPY",
     rates: [
-      { label: "60 Min", price: "₹15,000" },
-      { label: "90 Min", price: "₹25,000" },
+      { label: "60 Min", price: "â‚¹15,000" },
+      { label: "90 Min", price: "â‚¹25,000" },
     ],
-    priceSummary: "60 Min: ₹15,000 · 90 Min: ₹25,000",
+    priceSummary: "60 Min: â‚¹15,000 Â· 90 Min: â‚¹25,000",
     description:
       "A premium dual massage for partners to relax together. Creates a soothing, intimate experience in a calm setting.",
     highlights: [
@@ -459,7 +459,7 @@ export const SPA_SERVICES: SpaService[] = [
       "Intimate private suite",
       "Soothing luxury setting",
     ],
-    image: "/images/jacuzzi-hydro-suite.png",
+    image: "/images/jacuzzi-hydro-suite.jpg",
   },
 ];
 

@@ -135,33 +135,40 @@ export function HeroVideoBackground({
       });
     };
 
-    if (window.YT?.Player) {
-      createPlayer();
-    } else {
-      window.__rivonaYtCallbacks = window.__rivonaYtCallbacks || [];
-      window.__rivonaYtCallbacks.push(createPlayer);
+    const startInit = () => {
+      if (disposed) return;
+      if (window.YT?.Player) {
+        createPlayer();
+      } else {
+        window.__rivonaYtCallbacks = window.__rivonaYtCallbacks || [];
+        window.__rivonaYtCallbacks.push(createPlayer);
 
-      const previousReady = window.onYouTubeIframeAPIReady;
-      window.onYouTubeIframeAPIReady = () => {
-        if (typeof previousReady === "function") previousReady();
-        const q = window.__rivonaYtCallbacks || [];
-        window.__rivonaYtCallbacks = [];
-        q.forEach((cb) => cb());
-      };
+        const previousReady = window.onYouTubeIframeAPIReady;
+        window.onYouTubeIframeAPIReady = () => {
+          if (typeof previousReady === "function") previousReady();
+          const q = window.__rivonaYtCallbacks || [];
+          window.__rivonaYtCallbacks = [];
+          q.forEach((cb) => cb());
+        };
 
-      const existingScript = document.querySelector(
-        'script[src="https://www.youtube.com/iframe_api"]'
-      );
-      if (!existingScript) {
-        const script = document.createElement("script");
-        script.src = "https://www.youtube.com/iframe_api";
-        script.async = true;
-        document.head.appendChild(script);
+        const existingScript = document.querySelector(
+          'script[src="https://www.youtube.com/iframe_api"]'
+        );
+        if (!existingScript) {
+          const script = document.createElement("script");
+          script.src = "https://www.youtube.com/iframe_api";
+          script.async = true;
+          document.head.appendChild(script);
+        }
       }
-    }
+    };
+
+    // Defer YouTube player setup slightly so route paint completes instantly
+    const initTimer = window.setTimeout(startInit, 80);
 
     return () => {
       disposed = true;
+      window.clearTimeout(initTimer);
       if (fadeTimer !== undefined) window.clearTimeout(fadeTimer);
       if (loopMonitor !== undefined) window.clearInterval(loopMonitor);
       if (playerRef.current) {

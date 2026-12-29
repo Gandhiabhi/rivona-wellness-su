@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { SITE_CONFIG } from "./site";
 
 interface SeoOptions {
@@ -12,7 +12,7 @@ export function buildPageMetadata({
   title,
   description,
   path,
-  image = "/images/lobby-corridor.png",
+  image = "/images/lobby-corridor.jpg",
 }: SeoOptions): Metadata {
   const canonicalUrl = `${SITE_CONFIG.url}${path === "/" ? "" : path}`;
   const ogImage = image.startsWith("http") ? image : `${SITE_CONFIG.url}${image}`;
@@ -35,7 +35,7 @@ export function buildPageMetadata({
           url: ogImage,
           width: 1600,
           height: 1066,
-          alt: `${SITE_CONFIG.brandName} — ${title}`,
+          alt: `${SITE_CONFIG.brandName} â€” ${title}`,
         },
       ],
     },

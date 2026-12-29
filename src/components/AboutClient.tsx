@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React from "react";
 import { SpaceGallerySection } from "./SpaceGallerySection";
@@ -53,7 +53,7 @@ export function AboutClient() {
             <FadeUp delay={0.12} className="lg:col-span-5">
               <div className="overflow-hidden rounded-[2rem] border border-[#EFE6DA] bg-white aspect-[4/4] group shadow-[0_18px_45px_rgba(35,31,29,0.05)]">
                 <img
-                  src="/images/lobby-arched.png"
+                  src="/images/lobby-arched.jpg"
                   alt="Arched sanctuary corridor at Rivona The House Of Wellness"
                   className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                 />
@@ -106,7 +106,7 @@ export function AboutClient() {
               <p className="eyebrow">WHAT WE DO</p>
               <h2 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-normal text-[#231F1D] leading-[1.22]">
                 Rivona The House Of Wellness wasn&apos;t created to offer simple
-                therapies — it was created because modern life rarely gives us
+                therapies â€” it was created because modern life rarely gives us
                 permission to slow down.
               </h2>
 
